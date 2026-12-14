@@ -1,0 +1,7 @@
+const REQUEST_STATUS = {
+  PENDING: 'PENDING',
+  APPROVED: 'APPROVED',
+  REJECTED: 'REJECTED',
+};
+
+module.exports = { REQUEST_STATUS };
