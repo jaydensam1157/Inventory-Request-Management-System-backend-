@@ -17,7 +17,7 @@ const registerUser = async ({ username, email, password, role }) => {
     username: username.trim(),
     email: normalizedEmail,
     password,
-    role: role ? String(role).toUpperCase() : 'STAFF',
+    role:'STAFF',
   });
 
   return { token: generateToken(user), user };
